@@ -39,17 +39,35 @@ Behind a proxy, set the `HTTPS_PROXY` environment variable (for example `http://
 
 ## Features
 
-- Login screen with **Neighbors** (MNDP discovery of MikroTik devices on the LAN) and **saved routers**, like Winbox
-- Every Winbox menu of RouterOS v7, in movable, resizable windows
-- Lists refreshed live, sortable, with a Find box, flags, icons and the Interface List shown as a tree (VLANs under their parent)
-- Add, edit, enable, disable and remove entries; only changed fields are sent to the router
+- Login window with **Neighbors** (MNDP discovery of MikroTik devices on the LAN) and **saved routers**, like Winbox
+
+![Login window with the neighbors list](images/screenshot-login.png)
+
+- Every Winbox menu of RouterOS v7, in movable, resizable windows with minimize and maximize buttons, and a **Windows** list in the top bar
+- Windows opened from a submenu have a tab per entry (Filter Rules, NAT, Mangle, Raw...)
+
+![IP > Firewall submenu](images/screenshot-menus.png)
+
+- Lists refreshed live, sortable, with a Find box, flags, icons, `// comment` lines like Winbox, and the Interface List shown as a tree (VLANs under their parent)
+- Firewall rules with action icons and **Bytes / Packets** counters
+
+![Firewall Filter with tabs, icons and counters](images/screenshot-firewall.png)
+
+- Interface window with a live Tx/Rx graph, port speed, max rates and totals
+
+![Interface ether1 with its traffic graph](images/screenshot-interface.png)
+
+- **Log** with an icon per topic (error, warning, firewall, DHCP, account...) and Auto Scroll
+
+![Log window](images/screenshot-log.png)
+
+- Add, edit, enable, disable and remove entries; only changed fields are sent to the router. Fields with several values (DNS servers, VLAN IDs...) get one box per value with `-` and `+` buttons, yes/no fields are checkboxes
+
+![DNS Settings with several servers](images/screenshot-dns.png)
+
 - **New Terminal**: the RouterOS console over Winbox (8291), or over MAC-Telnet when the router has no IP
-- Live traffic graph and Torch on interfaces, firewall counters, RouterOS package updates from Quick Set
+- Torch on interfaces, RouterOS package updates from Quick Set and the top bar
 - **Demo mode**: a fake router with realistic data, to try RosBox without hardware
-
-![Firewall Filter with status icons](images/screenshot-firewall.png)
-
-![Winbox menus](images/screenshot-menus.png)
 
 ## Router setup
 
